@@ -43,7 +43,7 @@ Discord Relay forwards messages from selected Discord channels to Discord webhoo
 ## Installation
 
 ```bash
-git clone https://github.com/ru-dash/discord-relay.git
+git clone https://github.com/jacob-dash/discord-relay.git
 cd discord-relay
 npm install
 ```
